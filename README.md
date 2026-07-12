@@ -148,17 +148,8 @@ A food ordering platform where users can browse, order meals, and discover recip
 
 ## 📈 GitHub Progress
 
-<div align="center">
 
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sunil0x&theme=tokyonight)
 
-<br/>
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sunil0x&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0D0D&title_color=7C3AED&icon_color=A78BFA&text_color=C4B5FD&include_all_commits=true&count_private=true)
-&nbsp;
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sunil0x&layout=donut&theme=midnight-purple&hide_border=true&bg_color=0D0D0D&title_color=7C3AED&text_color=C4B5FD&langs_count=8)
-
-<br/>
 
 
 <br/>
