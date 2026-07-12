@@ -160,7 +160,6 @@ A food ordering platform where users can browse, order meals, and discover recip
 
 <br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=sunil0x&theme=midnight-purple&hide_border=true&background=0D0D0D&stroke=7C3AED&ring=A78BFA&fire=7C3AED&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=6D28D9)
 
 <br/>
 
