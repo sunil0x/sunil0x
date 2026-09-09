@@ -212,7 +212,7 @@ I'm always open to connecting with fellow developers, collaborators, or anyone i
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_My_Website-7C3AED?style=for-the-badge)](https://www.sunilpaudel013.com.np/)
-[![Email](https://img.shields.io/badge/📧_Email-sunilpaudel@gmail.com-EA4335?style=for-the-badge)](mailto:sunilpaudel@gmail.com)
+[![Email](https://img.shields.io/badge/📧_Email-sunilpaudel@gmail.com-EA4335?style=for-the-badge)](mailto:sunilpaudel013@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=for-the-badge)](https://www.linkedin.com/in/sunil-paudel-1a4a08327)
 
 </div>
