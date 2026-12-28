@@ -1,32 +1,40 @@
+# Sunil Paudel
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=sunil0x&mode=light&v=2026-12-24" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=sunil0x&mode=dark&v=2026-12-24" width="100%" alt="Sunil Paudel's repositories as an aquarium" />
-</picture>
+Engineering student building toward a career in AI engineering. I work mainly in Python, and I'm learning how to build reliable applications around language models: structured outputs, validation, evaluation and backend services.
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+[Website](https://www.sunilpaudel013.com.np/) · [GitHub](https://github.com/sunil0x)
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=sunil0x&mode=light&v=2026-12-24" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=sunil0x&mode=dark&v=2026-12-24" width="100%" alt="About Sunil Paudel: Engineering Student | Building with Python, Data & the Web | Open to Collaborate" />
-</picture>
+## Currently working on
 
-<a href="https://github.com/sunil0x/nepse_dataanalysis"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=0&r=nepse_dataanalysis&mode=light&v=2026-12-24" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=0&r=nepse_dataanalysis&mode=dark&v=2026-12-24" width="49%" alt="NEPSE Data Analysis" /></picture></a>
-<a href="https://github.com/Shishir-129/Career_Mentor_Companion"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=1&r=Career_Mentor_Companion&mode=light&v=2026-12-24" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=1&r=Career_Mentor_Companion&mode=dark&v=2026-12-24" width="49%" alt="Career Mentor Companion" /></picture></a>
+**AgentFlow AI** — an email assistant that classifies messages by category and priority, with a confidence score, a summary and a suggested reply.
 
-<a href="https://github.com/Shishir-129/Yumio-The_Food_Delivery_App"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=2&r=Yumio-The_Food_Delivery_App&mode=light&v=2026-12-24" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=2&r=Yumio-The_Food_Delivery_App&mode=dark&v=2026-12-24" width="49%" alt="Yumio Food Delivery App" /></picture></a>
-<a href="https://github.com/prashant7738/Agent_Eval_Pipeline"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=3&r=Agent_Eval_Pipeline&mode=light&v=2026-12-24" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sunil0x&i=3&r=Agent_Eval_Pipeline&mode=dark&v=2026-12-24" width="49%" alt="Agent Evaluation Pipeline" /></picture></a>
+- Runs a local model (Qwen 2.5 7B through Ollama) with schema-constrained JSON output validated by Pydantic.
+- Scored 100% on an initial 40-email test set. That set is small, so I'm expanding it.
+- Building a FastAPI backend with PostgreSQL to store classification history.
+- Planning to add other model providers later, to compare results.
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=sunil0x&mode=light&v=2026-12-24" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=sunil0x&mode=dark&v=2026-12-24" width="100%" alt="Languages: Python, Jupyter Notebook, CSS, HTML, JavaScript" />
-</picture>
+## Skills
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=sunil0x&mode=light&v=2026-12-24" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=sunil0x&mode=dark&v=2026-12-24" width="100%" alt="GitHub contribution activity, streak and yearly contributions" />
-</picture>
+| Area | What I use |
+|---|---|
+| Languages | Python, JavaScript, SQL, HTML, CSS |
+| AI and LLMs | Ollama, prompt design, structured output, Pydantic validation |
+| Backend and data | FastAPI, PostgreSQL, pandas |
+| Tools | Git, GitHub, Jupyter |
 
-<a href="https://github.com/sunil0x">GitHub</a> · <a href="https://www.sunilpaudel013.com.np/">Website</a>
+## Projects
 
-<sub>Aquarium · fish are repositories, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+- **[NEPSE Data Analysis](https://github.com/sunil0x/nepse_dataanalysis)** — Python analysis of Nepal Stock Exchange data, including data preprocessing, feature engineering and models in notebooks.
+- **[Agent Eval Pipeline](https://github.com/prashant7738/Agent_Eval_Pipeline)** — Evaluation pipeline for a research paper comparing ROUGE-L, Bradley-Terry/Elo, SelfCheckGPT and Cohen's Kappa for assessing LLM outputs. [Your role.]
+- **[Career Mentor Companion](https://github.com/Shishir-129/Career_Mentor_Companion)** — Interview coaching platform for data scientists and analysts, with feedback and scoring. [Live demo](https://career-mentor-companion.vercel.app). [Your role.]
+- **[Yumio](https://github.com/Shishir-129/Yumio-The_Food_Delivery_App)** — Food ordering website built with the PERN stack. [Your role.]
+
+## Learning next
+
+- Evaluating LLM output more systematically, beyond accuracy on a small test set
+- Backend practice: testing, migrations and deployment
+- Comparing local and hosted models on the same tasks
+
+## Contact
+
+[Website](https://www.sunilpaudel013.com.np/) · [GitHub](https://github.com/sunil0x)
