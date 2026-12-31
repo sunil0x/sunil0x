@@ -26,8 +26,8 @@ Engineering student building toward a career in AI engineering. I work mainly in
 
 - **[NEPSE Data Analysis](https://github.com/sunil0x/nepse_dataanalysis)** — Python analysis of Nepal Stock Exchange data, including data preprocessing, feature engineering and models in notebooks.
 - **[Agent Eval Pipeline](https://github.com/prashant7738/Agent_Eval_Pipeline)** — Evaluation pipeline for a research paper comparing ROUGE-L, Bradley-Terry/Elo, SelfCheckGPT and Cohen's Kappa for assessing LLM outputs. [Your role.]
-- **[Career Mentor Companion](https://github.com/Shishir-129/Career_Mentor_Companion)** — Interview coaching platform for data scientists and analysts, with feedback and scoring. [Live demo](https://career-mentor-companion.vercel.app). [Your role.]
-- **[Yumio](https://github.com/Shishir-129/Yumio-The_Food_Delivery_App)** — Food ordering website built with the PERN stack. [Your role.]
+- **[Career Mentor Companion](https://github.com/Shishir-129/Career_Mentor_Companion)** — Interview coaching platform for data scientists and analysts, with feedback and scoring. [Live demo](https://career-mentor-companion.vercel.app). [Leader]
+- **[Yumio](https://github.com/Shishir-129/Yumio-The_Food_Delivery_App)** — Food ordering website built with the PERN stack. [Frontend]
 
 ## Learning next
 
